@@ -1,0 +1,618 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family: "Raleway";
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333333;
+}
+
+header {
+    background-color: #3b5366;
+    color: white;
+    padding: 1px 0;
+    text-align: center;
+}
+
+header .menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 180px;
+}
+
+header .menu nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.sombra {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.sect1 {
+    background-image: url('../assets/images/iphone.png');
+    background-repeat: no-repeat;
+    height: 400px;
+    padding: 20px 0 0 0;
+    background-position: 170px 0px;
+    background-size: 400px;
+}
+
+.sect1 .textos {
+    max-width: 600px;
+    margin-left: 680px;
+    text-align: left;
+}
+
+.textos h1 {
+    font-size: 50px;
+    margin-bottom: 5px;
+}
+
+.textos p {
+    font-size: 17px;
+}
+
+.par-gris {
+    color: grey;
+    margin-top: 15px;
+}
+
+.botones {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.botones button {
+    background-color: #008cff;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.botones a {
+    color: white;
+    font-size: 16px;
+}
+
+.banner {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px 0;
+    background-color: #e7e7e7;
+    border-bottom: 2px solid #c4c4c4;
+}
+
+.banner img {
+    height: 40px;
+    width: auto;
+}
+
+.sect2 {
+    display: flex;
+    gap: 40px;
+    padding: 80px;
+    text-align: center;
+}
+
+.sect2 h2 {
+    font-size: 22px;
+}
+
+.sect2 p {
+    color: grey;
+    margin-top: 2px;
+}
+
+.Nub button {
+    background-color: #008cff;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 30px;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+}
+
+.sect3 {
+    display: flex;
+    padding: 20px 80px;
+    gap: 10px;
+}
+
+.imagenes {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 0 80px;
+}
+
+.imagenes img {
+    width: 270px;
+    height: 200px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.sect4 {
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    padding: 120px 0 60px 0;
+}
+
+.TW {
+    flex: 1;
+    max-width: 480px;
+}
+
+.img-wifi {
+    flex: 1;
+    max-width: 480px;
+}
+
+.TW h3 {
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.img-wifi h3 {
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.text4 {
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.text4 img {
+    height: 100px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.text4 h4 {
+    font-size: 18px;
+    font-weight: 400;
+    color: #333333;
+}
+
+.text4 p {
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+.text4 span {
+    font-size: 12px;
+    color: #b0bec5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hiper {
+    margin-top: 10px;
+    color: #2196f3;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.textTW {
+    margin-bottom: 18px;
+}
+
+.textTW p {
+    color: #888;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.textTW span {
+    color: #c1c1c1;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.TW a {
+    text-decoration: none;
+    color: #1796ff;
+}
+
+strong {
+    color: #676767;
+}
+
+hr {
+    margin-left: 100px;
+    background-color: #000000;
+    width: 82%;
+    margin: 10px auto;
+}
+
+footer {
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer .autor {
+    color: #888;
+    font-size: 15px;
+    margin-left: 150px;
+}
+
+footer .redes {
+    display: flex;
+    gap: 13px;
+    margin-right: 150px;
+}
+
+footer .redes img {
+    height: 35px;
+    border-radius: 30%;
+}
+
+@media (max-width:1279px) {
+
+    header .menu {
+        padding: 30px 100px;
+    }
+
+    .sect1 {
+        background-position: 100px 0px;
+        height: 345px;
+        background-size: 300px;
+    }
+
+    .sect1 .textos {
+        margin-left: 450px;
+        max-width: 500px;
+    }
+
+    .textos h1 {
+        font-size: 40px;
+    }
+
+    .textos p {
+        font-size: 15px;
+    }
+
+    .banner {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px 40px;
+    }
+
+    .banner img {
+        height: 30px;
+    }
+
+    .sect2 h2 {
+        font-size: 20px;
+    }
+
+    .sect2 p {
+        font-size: 14px;
+    }
+
+    .sect3 {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 40px 100px;
+    }
+
+    .imagenes {
+        justify-content: center;
+        padding: 0 100px;
+    }
+
+    .imagenes img {
+        width: 200px;
+        height: 150px;
+    }
+
+    .sect4 {
+        flex-direction: column;
+        align-items: center;
+        gap: 60px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    footer .autor,
+    footer .redes {
+        margin: 0;
+    }
+}
+
+@media (max-width:920px) {
+
+    header .menu a {
+        font-size: 15px;
+    }
+
+    .menu img {
+        height: 30px;
+    }
+
+    .sect1 {
+        height: 280px;
+        background-size: 250px;
+    }
+
+    .sect1 .textos {
+        margin-left: 380px;
+    }
+
+    .sect1 .textos h1 {
+        font-size: 30px;
+    }
+
+    .sect1 .textos p {
+        font-size: 12px;
+    }
+
+    .botones button {
+        padding: 10px 20px;
+        font-size: 12px;
+    }
+
+    .botones a {
+        font-size: 12px;
+    }
+
+    .banner {
+        padding: 20px;
+    }
+
+    .sect2 {
+        padding: 40px 20px;
+        gap: 20px;
+    }
+
+    .Nub img {
+        height: 100px;
+    }
+
+    .sect2 h2 {
+        font-size: 18px;
+    }
+
+    .sect2 p {
+        font-size: 12px;
+    }
+
+    .sect2 button {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    header .menu {
+        padding: 20px;
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .sect1 {
+        background-size: auto 60%;
+        background-size: 55% auto;
+        background-position: 115px bottom;
+        height: 105vh;
+    }
+
+    .sect1 .textos {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .textos h1 {
+        font-size: 22px;
+    }
+
+    .textos p {
+        font-size: 11px;
+    }
+
+    .botones {
+        align-items: center;
+        margin-left: 20%;
+    }
+
+    .banner {
+        gap: 10px;
+    }
+
+    .banner img {
+        height: 25px;
+    }
+
+    .sect2 {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .sect2 h2 {
+        font-size: 16px;
+    }
+
+    .sect2 p {
+        font-size: 11px;
+    }
+
+    .sect3 {
+        margin-left: 30%;
+        gap: 10px;
+        padding: 20px 10px;
+    }
+
+    .imagenes {
+        flex-direction: column;
+        gap: 12px;
+        align-items: center;
+    }
+
+    .imagenes img {
+        width: 100%;
+        height: auto;
+        max-width: 250px;
+    }
+
+    .sect4 {
+        flex-direction: column;
+        gap: 30px;
+        padding: 40px;
+        align-items: center;
+    }
+
+    .text4 {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .text4 img {
+        height: 150px;
+        width: 250px;
+    }
+
+    .TW h3,
+    .img-wifi h3 {
+        justify-content: center;
+        text-align: center;
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .text4 h4 {
+        font-size: 15px;
+    }
+
+    .text4 p {
+        font-size: 12px;
+    }
+
+    .text4 span {
+        font-size: 12px;
+    }
+
+    .hiper {
+        font-size: 13px;
+    }
+
+    .textTW p {
+        font-size: 12px;
+    }
+
+    .textTW span {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .sect1 {
+        background-size: 52% auto;
+        background-position: 86px bottom;
+        height: 87vh;
+    }
+
+    .sect1 .textos p {
+        font-size: 9px;
+    }
+
+    .botones {
+        align-items: center;
+        margin-left: 7%;
+    }
+
+    .banner {
+        gap: 20px;
+    }
+
+    .banner img {
+        height: 24px;
+    }
+
+    .sect2 .Nub img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .sect2 h2 {
+        font-size: 12px;
+    }
+
+    .sect2 p {
+        font-size: 10px;
+    }
+
+    .Nub button {
+        font-size: 10px;
+        margin-top: 20px;
+    }
+
+    .sect3 {
+        margin-left: 25%;
+        gap: 10px;
+    }
+
+    .imagenes {
+        gap: 15px;
+    }
+
+    .imagenes img {
+        max-width: 180px;
+    }
+
+    .text4 p {
+        font-size: 10px;
+    }
+
+    .text4 span {
+        font-size: 10px;
+    }
+
+    .text4 img {
+        height: 100px;
+        width: 180px;
+    }
+
+    .TW h3,
+    .img-wifi h3 {
+        font-size: 15px;
+    }
+}
