@@ -223,6 +223,10 @@ header .menu nav a {
     font-size: 15px;
 }
 
+.sect4 .hiper{
+    cursor: pointer;
+}
+
 .textTW {
     margin-bottom: 18px;
 }
